@@ -1,6 +1,9 @@
 # Yii2 Migrations Bootstrap
+[![Latest Stable Version](https://poser.pugx.org/horat1us/yii2-migration-bootstrap/version)](https://packagist.org/packages/horat1us/yii2-migration-bootstrap)
+[![Total Downloads](https://poser.pugx.org/horat1us/yii2-migration-bootstrap/downloads)](https://packagist.org/packages/horat1us/yii2-migration-bootstrap)
 [![Test & Lint](https://github.com/horat1us-oss/yii2-migration-bootstrap/actions/workflows/php.yml/badge.svg?branch=master)](https://github.com/horat1us-oss/yii2-migration-bootstrap/actions/workflows/php.yml)
-[![codecov](https://codecov.io/gh/Horat1us/yii2-migration-bootstrap/branch/master/graph/badge.svg)](https://codecov.io/gh/Horat1us/yii2-migration-bootstrap)
+[![codecov](https://codecov.io/gh/horat1us-oss/yii2-migration-bootstrap/branch/master/graph/badge.svg)](https://codecov.io/gh/horat1us-oss/yii2-migration-bootstrap)
+[![License](https://poser.pugx.org/horat1us/yii2-migration-bootstrap/license)](https://packagist.org/packages/horat1us/yii2-migration-bootstrap)
 
 This package provides `\yii\base\BootstrapInterface` implementation to append packages migrations to console application.  
 Main purpose is to prevent mistakes while re-configuring console application.  

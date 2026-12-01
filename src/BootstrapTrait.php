@@ -17,7 +17,7 @@ trait BootstrapTrait
      * @throws base\InvalidConfigException
      */
     protected function append(
-        console\Application $application
+        console\Application $application,
     ): void {
         $application->setAliases($this->getAliases());
 
@@ -48,13 +48,13 @@ trait BootstrapTrait
         if ($controllerMap[$id]['class'] !== $reference['class']) {
             throw new base\InvalidConfigException(
                 "Incompatible {$application->id} controller map. Controller {$id} already configured as "
-                . $controllerMap[$id]['class'] . ", {$reference['class']} expected"
+                . $controllerMap[$id]['class'] . ", {$reference['class']} expected",
             );
         }
 
         $controllerMap[$id]['migrationNamespaces'] = array_merge(
             $controllerMap[$id]['migrationNamespaces'] ?? [],
-            $this->getNamespaces()
+            $this->getNamespaces(),
         );
     }
 

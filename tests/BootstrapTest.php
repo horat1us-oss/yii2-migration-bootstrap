@@ -88,8 +88,8 @@ class BootstrapTest extends TestCase
 
         $this->assertIsArray($this->app->controllerMap[static::ID]);
         $this->assertEquals($this->bootstrap->reference + [
-                'migrationNamespaces' => [__NAMESPACE__]
-            ], $this->app->controllerMap[static::ID]);
+            'migrationNamespaces' => [__NAMESPACE__],
+        ], $this->app->controllerMap[static::ID]);
     }
 
     public function testIncompatibleControllerMap(): void
@@ -98,7 +98,7 @@ class BootstrapTest extends TestCase
 
         $this->expectException(base\InvalidConfigException::class);
         $this->expectExceptionMessage(
-            'Incompatible  controller map. Controller test-migrate already configured as yii\console\controllers\MigrateController, Horat1us\Yii\Migration\Tests\BootstrapTest expected' // phpcs:ignore
+            'Incompatible  controller map. Controller test-migrate already configured as yii\console\controllers\MigrateController, Horat1us\Yii\Migration\Tests\BootstrapTest expected', // phpcs:ignore
         );
 
         /** @noinspection PhpUnhandledExceptionInspection */
@@ -127,7 +127,7 @@ class BootstrapTest extends TestCase
                 'class' => console\controllers\MigrateController::class,
                 'migrationNamespaces' => [__NAMESPACE__,],
             ],
-            $this->app->controllerMap['migrate']
+            $this->app->controllerMap['migrate'],
         );
     }
 

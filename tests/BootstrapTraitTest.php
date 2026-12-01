@@ -16,8 +16,7 @@ class BootstrapTraitTest extends TestCase
 {
     public function testDefaultMethodValues(): void
     {
-        $bootstrap = new class
-        {
+        $bootstrap = new class {
             use Migration\BootstrapTrait {
                 append as public;
             }
@@ -42,7 +41,7 @@ class BootstrapTraitTest extends TestCase
                 'class' => console\controllers\MigrateController::class,
                 'migrationNamespaces' => [__NAMESPACE__,],
             ],
-            $app->controllerMap['migrate']
+            $app->controllerMap['migrate'],
         );
     }
 }
