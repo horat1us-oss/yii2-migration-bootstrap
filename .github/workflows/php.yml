@@ -39,18 +39,17 @@ jobs:
           key: ${{ runner.os }}-php-${{ matrix.php-versions }}-${{ hashFiles('**/composer.lock') }}
           restore-keys: |
             ${{ runner.os }}-php-${{ matrix.php-versions }}-
-
       - name: Install dependencies
         if: steps.composer-cache.outputs.cache-hit != 'true'
         run: composer install --prefer-dist --no-progress
 
-      - name: Run PHP CodeSniffer lint
+      - name: Run PHP-CS-Fixer (PER-CS 3.0)
         run: composer run-script lint
 
       - name: Run PHPUnit tests
         run: composer run-script cover
 
-      - name: Upload coverage reports to Codecov with GitHub Action
+      - name: Upload coverage to CodeCov
         uses: codecov/codecov-action@v7
         with:
           token: ${{ secrets.CODECOV_TOKEN }} # not required for public repos
