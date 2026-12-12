@@ -8,8 +8,8 @@
 This package provides `\yii\base\BootstrapInterface` implementation to append packages migrations to console application.  
 Main purpose is to prevent mistakes while re-configuring console application.  
 
-Previous implementation was available in [horat1us/yii2-base](https://github.com/Horat1us/yii2-base) package
-as [BootstrapMigrations](https://github.com/Horat1us/yii2-base/blob/1.16.0/src/Traits/BootstrapMigrations.php) trait. 
+Previous implementation was available in [horat1us/yii2-base](https://github.com/horat1us-oss/yii2-base) package
+as [BootstrapMigrations](https://github.com/horat1us-oss/yii2-base/blob/1.16.0/src/Traits/BootstrapMigrations.php) trait. 
 
 Compatibility: tested on PHP 8.4, PHP 8.5
 
